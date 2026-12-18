@@ -1,0 +1,62 @@
+<!-- Emberveil — an original lane-duel card game. This page loads no library and no asset
+     from the network: every script, style and shape below is this repository's own. -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emberveil — a lane duel of the four sigils</title>
+<meta name="viewport" content="width=1280">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <div id="board-root" class="hidden">
+    <header id="topbar">
+      <div class="citadel foe">
+        <div class="citadel-name">Sable Coven</div>
+        <div class="citadel-life"><span class="life-pips" id="foe-life-pips"></span><span id="foe-life-num">10</span></div>
+      </div>
+      <div id="round-banner">
+        <div id="round-num">Round 1</div>
+        <div id="phase-note">The Coven schemes…</div>
+      </div>
+      <div class="citadel you">
+        <div class="citadel-name">Emberwarden (You)</div>
+        <div class="citadel-life"><span class="life-pips" id="you-life-pips"></span><span id="you-life-num">10</span></div>
+      </div>
+    </header>
+    <main id="lanes">
+      <section class="lane" id="lane-0" data-lane="0">
+        <div class="lane-zone foe-zone" id="foe-zone-0"></div>
+        <div class="lane-gutter" id="gutter-0"></div>
+        <div class="lane-zone you-zone" id="you-zone-0"></div>
+        <div class="lane-title"><span class="lane-mark lane-mark-0"></span>Lane of Ash</span></div>
+      </section>
+      <section class="lane" id="lane-1" data-lane="1">
+        <div class="lane-zone foe-zone" id="foe-zone-1"></div>
+        <div class="lane-gutter" id="gutter-1"></div>
+        <div class="lane-zone you-zone" id="you-zone-1"></div>
+        <div class="lane-title"><span class="lane-mark lane-mark-1"></span>Lane of Tides</span></div>
+      </section>
+      <section class="lane" id="lane-2" data-lane="2">
+        <div class="lane-zone foe-zone" id="foe-zone-2"></div>
+        <div class="lane-gutter" id="gutter-2"></div>
+        <div class="lane-zone you-zone" id="you-zone-2"></div>
+        <div class="lane-title"><span class="lane-mark lane-mark-2"></span>Lane of Wind</span></div>
+      </section>
+    </main>
+    <footer id="handbar">
+      <div id="ember-meter">
+        <div id="ember-label">Ember</div>
+        <div id="ember-pips"></div>
+      </div>
+      <div id="hand"></div>
+      <div id="hand-hint">Click a card, then a lane. Keys: 1–5 pick · Q/W/E lane · Enter play · Esc cancel</div>
+      <button id="sound-btn" title="Toggle sound" aria-label="Toggle sound">♪</button>
+    </footer>
+  </div>
+  <div id="overlay" class="overlay hidden"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
